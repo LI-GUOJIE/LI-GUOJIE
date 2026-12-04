@@ -22,7 +22,7 @@ I specialize in entering unfamiliar domains fast and shipping production-grade, 
 
 |  10+ yrs  |  50K  |  10M  |  2 TB  |
 |:---------:|:-----:|:-----:|:------:|
-| Experience | Concurrent users / node | Registered players | Daily data processed |
+| Experience | Concurrent users / node (load test) | Registered players | Daily data processed |
 
 </div>
 
@@ -63,7 +63,7 @@ I specialize in entering unfamiliar domains fast and shipping production-grade, 
       <br/><br/>
       <b>Horizontally Scalable Casual Game Server</b>
       <br/>
-      <sub>4-Tier Architecture: Gate · Game · Global · Platform &nbsp;|&nbsp; 50K concurrent users / node &nbsp;|&nbsp; Go · Redis</sub>
+      <sub>4-Tier Architecture: Gate · Game · Global · Platform &nbsp;|&nbsp; Load-tested to 50,000 concurrent users per node. &nbsp;|&nbsp; Go · Redis</sub>
     </td>
     <td align="center" width="480">
       <img src="./assets/MMORPG.png" width="440" alt="MMORPG Distributed Scene-Server Architecture"/>
@@ -107,7 +107,7 @@ I specialize in entering unfamiliar domains fast and shipping production-grade, 
 
 **Domains**
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Saviynt](https://img.shields.io/badge/IAM_·_Saviynt-0066ff?style=flat-square)
+![Saviynt](https://img.shields.io/badge/Saviynt_·_Preliminary_Research-0066ff?style=flat-square)
 
 <br/>
 
@@ -116,14 +116,14 @@ I specialize in entering unfamiliar domains fast and shipping production-grade, 
 ## 💼 Experience
 
 <details>
-<summary><b>Systems Engineer</b> — Kyoka Co., Ltd., Yokohama &nbsp;·&nbsp; <code>Jul 2024 – Present</code></summary>
+<summary><b>Systems Engineer</b> — Kyoka Co., Ltd., Yokohama &nbsp;·&nbsp; <code>Jul 2024 – present (scheduled to end 31 Dec 2026)</code></summary>
 <br/>
 
-**Shimizu Corp / Saviynt IAM** &nbsp;`Sep 2025 – Present`
+**Shimizu Corp / Identity Management** &nbsp;`Sep 2025 – present (scheduled to end 31 Dec 2026)`
 
-Designed and owned all data-processing code. Built the full AWS pipeline from scratch — CDK (IaC), Step Functions state machines, a Lambda per processing stage — and delivered requirements → coding → testing → deploy solo.
+Designed and implemented Python data processing on AWS Lambda. Orchestrated the processing stages with AWS Step Functions and provisioned the infrastructure with AWS CDK. Owned data-pipeline delivery from requirements to deployment. Conducted preliminary research on Saviynt.
 
-`Python` `TypeScript` `AWS CDK` `Step Functions` `Lambda` `Saviynt`
+`Python` `TypeScript` `AWS CDK` `Step Functions` `Lambda`
 
 ---
 
@@ -161,7 +161,7 @@ Client-computed / server-validated combat: Lua server issues random seeds → cl
 
 **HeHe Restaurant (Casual Online Game)**
 
-Designed a 4-layer server architecture: **Gate** (load balancing, DDoS blacklisting) → **Game** (horizontally scalable logic) → **Global** (cross-server auth, leaderboards, GM relay) → **Platform** (SDK docking, ops tools). Load-tested with real gameplay traffic to **50K concurrent users / node** and **10M registered players**; the live game later reached both figures in production. Built a Redis storage layer that meaningfully reduced login latency.
+Designed a 4-layer server architecture: **Gate** (load balancing, DDoS blacklisting) → **Game** (horizontally scalable logic) → **Global** (cross-server auth, leaderboards, GM relay) → **Platform** (SDK docking, ops tools). Load-tested to 50,000 concurrent users per node. The game reached 10 million registered players. Built a Redis storage layer that meaningfully reduced login latency.
 
 `Go` `Redis` `Bash`
 
@@ -237,7 +237,7 @@ One of three engineers who built this MMORPG from the ground up — **¥20M aver
 
 ## 🎓 Education & Misc
 
-- 🎓 **B.Eng.** Electronic Information Technology & Instrumentation — Hangzhou Dianzi University &nbsp;`2009–2013`
+- 🎓 **B.Eng.** Electronic Information Technology and Instrumentation — Hangzhou Dianzi University Information Engineering College &nbsp;`2009–2013`
 - 📜 Coursera Machine Learning & Deep Learning — [certificate ↗](https://coursera.org/account/accomplishments/certificate/CAT492NCEP52)
 - 🏆 Outstanding Employee Award — 7K7K &nbsp;`Jan 2017`
 - 🥈 2nd Prize, Zhejiang Provincial University Physics Competition &nbsp;`Jan 2011`
@@ -271,7 +271,7 @@ One of three engineers who built this MMORPG from the ground up — **¥20M aver
 <br/>
 
 <div align="center">
-<sub><i>Always eager to tackle hard problems and explore new technologies. Open to opportunities in New Zealand, the Netherlands, and Japan.</i></sub>
+<sub><i>Always eager to tackle hard problems and explore new technologies. Open to international relocation for the right opportunity.</i></sub>
 <br/><br/>
 
 <picture>
