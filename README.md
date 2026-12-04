@@ -9,8 +9,8 @@
 
 <br/>
 
-Backend engineer with a decade of delivery across **online gaming**, **retail AI**, **blockchain**, and **enterprise IAM**.
-I specialize in entering unfamiliar domains fast and shipping production-grade, highly scalable systems from scratch.
+I’m a backend engineer with 10+ years of experience. In China, I led server-side engineering on **HeHe Restaurant** and the **CUCKOO** game platform. I designed HeHe’s Go backend and built the services behind CUCKOO’s login and payment SDKs for partner game companies.
+At **7K7K**, I was one of three server engineers on *Starlight Legend*. I designed its C++ service for cross-server combat and social features. I also contribute to [zinx](https://github.com/aceld/zinx), a Go networking framework.
 
 <br/>
 
@@ -20,9 +20,9 @@ I specialize in entering unfamiliar domains fast and shipping production-grade, 
 
 <div align="center">
 
-|  10+ yrs  |  50K  |  10M  |  2 TB  |
+| 10+ years | 50,000 | 10 million | RMB 20 million |
 |:---------:|:-----:|:-----:|:------:|
-| Experience | Concurrent users / node (load test) | Registered players | Daily data processed |
+| Backend engineering | HeHe concurrent active users per node in production | HeHe registered players | Starlight Legend average monthly revenue |
 
 </div>
 
@@ -45,7 +45,7 @@ I specialize in entering unfamiliar domains fast and shipping production-grade, 
       <br/><br/>
       <b>Blockchain Game Platform — Hybrid Settlement Architecture</b>
       <br/>
-      <sub>Decoupled Game / Platform services · Custodial wallet management · On-chain NFT settlement &nbsp;|&nbsp; Go · Ethereum</sub>
+      <sub>Login and payment SDKs for partner games · Player-to-player item trades off-chain · Top-ups and platform purchases on-chain &nbsp;|&nbsp; Go · Ethereum</sub>
       <br/>
     </td>
     <td align="center" width="480">
@@ -63,7 +63,7 @@ I specialize in entering unfamiliar domains fast and shipping production-grade, 
       <br/><br/>
       <b>Horizontally Scalable Casual Game Server</b>
       <br/>
-      <sub>4-Tier Architecture: Gate · Game · Global · Platform &nbsp;|&nbsp; Load-tested to 50,000 concurrent users per node. &nbsp;|&nbsp; Go · Redis</sub>
+      <sub>Load-aware gateway · Horizontally scalable game servers · Redis-backed rankings within Global Server &nbsp;|&nbsp; 50,000 concurrent active users per node in production &nbsp;|&nbsp; Go · Redis</sub>
     </td>
     <td align="center" width="480">
       <img src="./assets/MMORPG.png" width="440" alt="MMORPG Distributed Scene-Server Architecture"/>
@@ -141,7 +141,7 @@ Continued development of the Python data pipelines powering a nationwide AI supp
 
 **CUCKOO Blockchain Game Platform**
 
-Built the Go backend (REST API, business logic, DB design, microservice integration) and designed an on-chain / off-chain hybrid settlement model: high-frequency trades batched off-chain for throughput; critical operations settled on-chain via smart contracts. Owned all server-side blockchain interaction.
+Built the Go backend behind CUCKOO’s login and payment SDKs for partner game companies, including the REST API, business logic and database design. Player-to-player item trades were processed off-chain for throughput. Top-ups and platform-item purchases settled on-chain through smart-contract calls.
 
 `Go` `Node.js` `Ethereum` `Redis` `MongoDB` `MySQL`
 
@@ -161,7 +161,9 @@ Client-computed / server-validated combat: Lua server issues random seeds → cl
 
 **HeHe Restaurant (Casual Online Game)**
 
-Designed a 4-layer server architecture: **Gate** (load balancing, DDoS blacklisting) → **Game** (horizontally scalable logic) → **Global** (cross-server auth, leaderboards, GM relay) → **Platform** (SDK docking, ops tools). Load-tested to 50,000 concurrent users per node. The game reached 10 million registered players. Built a Redis storage layer that meaningfully reduced login latency.
+Designed and implemented the Go server architecture. A load-aware gateway assigned players to horizontally scalable game servers. The Global Server prevented duplicate logins, coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
+
+Load tests with real gameplay traffic reached **50,000 concurrent active users per node**. The live game later reached the same scale in production, with **10 million registered players** overall.
 
 `Go` `Redis` `Bash`
 
@@ -207,7 +209,7 @@ Self-studied Japanese along the way — which led directly to relocating to Japa
 
 **Starlight Legend (MMORPG)** &nbsp;— [gameplay video ↗](https://youtu.be/Q-OZdoF_VGA)
 
-One of three engineers who built this MMORPG from the ground up — **¥20M average monthly revenue** across China, Korea, Taiwan, Thailand, and Singapore. Designed the cross-server Global Service (shared-memory IPC). Owned most gameplay systems: event engine (hot-reload, refactored from one event per type / day-precision to multiple concurrent events at second-precision), skills, guilds, arena, NPC AI, shop, and leaderboards.
+One of three server engineers on this MMORPG, which generated **RMB 20 million in average monthly revenue** across five Asian markets. Designed the cross-server Global Service (shared-memory IPC). Owned most gameplay systems: event engine (hot-reload, refactored from one event per type / day-precision to multiple concurrent events at second-precision), skills, guilds, arena, NPC AI, shop, and leaderboards.
 
 `C++` `MySQL` `Bash`
 
@@ -227,7 +229,7 @@ One of three engineers who built this MMORPG from the ground up — **¥20M aver
 
 </div>
 
-**zinx — Contributor** &nbsp;·&nbsp; [PR #231](https://github.com/aceld/zinx/pull/231) (merged): Added a connection-bound worker allocation mode to the message dispatcher, so connections sharing a worker no longer block each other under high concurrency. &nbsp;`★ 7.8k` &nbsp;`1.3k forks`
+**zinx — Contributor** &nbsp;·&nbsp; [PR #231](https://github.com/aceld/zinx/pull/231) (merged): Added an optional mode to the message dispatcher that assigns a dedicated worker to each connection. &nbsp;`★ 7.8k` &nbsp;`1.3k forks`
 
 **AIGC-RPG-DEMO** &nbsp;·&nbsp; Text-based RPG powered by generative AI, built to run on Google Colab. An experiment in LLM-driven game narrative.
 
@@ -263,15 +265,13 @@ One of three engineers who built this MMORPG from the ground up — **¥20M aver
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-guojie-li)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/LI--GUOJIE-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LI-GUOJIE)
-&nbsp;
-[![Location](https://img.shields.io/badge/Yokohama,_Japan-0066ff?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
 <br/>
 
 <div align="center">
-<sub><i>Always eager to tackle hard problems and explore new technologies. Open to international relocation for the right opportunity.</i></sub>
+<sub><i>Open to international relocation with visa sponsorship.</i></sub>
 <br/><br/>
 
 <picture>
