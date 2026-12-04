@@ -117,101 +117,89 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 <details>
 <summary><b>Systems Engineer</b> — Kyoka Co., Ltd., Yokohama &nbsp;·&nbsp; <code>Jul 2024 – present (scheduled to end 31 Dec 2026)</code></summary>
-<br/>
 
-**Shimizu Corp / Identity Management** &nbsp;`Sep 2025 – present (scheduled to end 31 Dec 2026)`
+- **Shimizu Corp / Identity Management** &nbsp;`Sep 2025 – present (scheduled to end 31 Dec 2026)`
 
-Designed and implemented Python data processing on AWS Lambda. Orchestrated the processing stages with AWS Step Functions and provisioned the infrastructure with AWS CDK. Owned data-pipeline delivery from requirements to deployment. Conducted preliminary research on Saviynt.
+  Designed and implemented Python data processing on AWS Lambda. Orchestrated the processing stages with AWS Step Functions and provisioned the infrastructure with AWS CDK. Owned data-pipeline delivery from requirements to deployment. Conducted preliminary research on Saviynt.
 
-`Python` `TypeScript` `AWS CDK` `Step Functions` `Lambda`
+  `Python` `TypeScript` `AWS CDK` `Step Functions` `Lambda`
 
----
+- **7-Eleven Japan AI Ordering System** &nbsp;`Jul 2024 – Aug 2025`
 
-**7-Eleven Japan AI Ordering System** &nbsp;`Jul 2024 – Aug 2025`
+  Continued development of the Python data pipelines powering a nationwide AI supply-chain platform deployed across 21,000+ stores.
 
-Continued development of the Python data pipelines powering a nationwide AI supply-chain platform deployed across 21,000+ stores.
-
-`Python` `VBA` `Bash`
+  `Python` `VBA` `Bash`
 
 </details>
 
 <details>
 <summary><b>Lead Game Server Engineer</b> — Hangzhou Qingyu Technology Co., Ltd. &nbsp;·&nbsp; <code>Jul 2023 – Feb 2024</code></summary>
-<br/>
 
-**CUCKOO Blockchain Game Platform**
+- **CUCKOO Blockchain Game Platform**
 
-Built the Go backend behind CUCKOO’s login and payment SDKs for partner game companies, including the REST API, business logic and database design. Player-to-player item trades were processed off-chain for throughput. Top-ups and platform-item purchases settled on-chain through smart-contract calls.
+  Built the Go backend behind CUCKOO’s login and payment SDKs for partner game companies, including the REST API, business logic and database design. Player-to-player item trades were processed off-chain for throughput. Top-ups and platform-item purchases settled on-chain through smart-contract calls.
 
-`Go` `Node.js` `Ethereum` `Redis` `MongoDB` `MySQL`
+  `Go` `Node.js` `Ethereum` `Redis` `MongoDB` `MySQL`
 
----
+- **Fuss of Three Kingdoms**
 
-**Fuss of Three Kingdoms**
+  Client-computed / server-validated combat: Lua server issues random seeds → client runs the battle simulation → Node.js validator replays it server-side to detect cheating.
 
-Client-computed / server-validated combat: Lua server issues random seeds → client runs the battle simulation → Node.js validator replays it server-side to detect cheating.
-
-`Go` `Lua (skynet)` `Node.js`
+  `Go` `Lua (skynet)` `Node.js`
 
 </details>
 
 <details>
 <summary><b>Lead Game Server Engineer</b> — Hangzhou Quweiyou Network Technology Co., Ltd. &nbsp;·&nbsp; <code>Sep 2021 – Apr 2023</code></summary>
-<br/>
 
-**HeHe Restaurant (Casual Online Game)**
+- **HeHe Restaurant (Casual Online Game)**
 
-Designed and implemented the Go server architecture. A load-aware gateway assigned players to horizontally scalable game servers. The Global Server prevented duplicate logins, coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
+  Designed and implemented the Go server architecture. A load-aware gateway assigned players to horizontally scalable game servers. The Global Server prevented duplicate logins, coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
 
-Load tests with real gameplay traffic reached **50,000 concurrent active users per node**. The live game later reached the same scale in production, with **10 million registered players** overall.
+  Load tests with real gameplay traffic reached **50,000 concurrent active users per node**. The live game later reached the same scale in production, with **10 million registered players** overall.
 
-`Go` `Redis` `Bash`
+  `Go` `Redis` `Bash`
 
 </details>
 
 <details>
 <summary><b>IT Engineer</b> — WISDOM JAPAN, Yokohama &nbsp;·&nbsp; <code>Jul 2018 – Jun 2021</code></summary>
-<br/>
 
-**7-Eleven Japan AI Ordering System**
+- **7-Eleven Japan AI Ordering System**
 
-Core data-processing module for **2+ TB of daily sales data** from 21,000 stores across Japan; later rolled out globally.
+  Core data-processing module for **2+ TB of daily sales data** from 21,000 stores across Japan; later rolled out globally.
 
-`Python` `pandas` `pytest`
+  `Python` `pandas` `pytest`
 
----
+- **Nikkei QUICK Stock Page Migration**
 
-**Nikkei QUICK Stock Page Migration**
+  Self-taught React from scratch and delivered the majority of the codebase in 3 months — the client's original estimate was 1 year.
 
-Self-taught React from scratch and delivered the majority of the codebase in 3 months — the client's original estimate was 1 year.
-
-`React` `Node.js`
+  `React` `Node.js`
 
 </details>
 
 <details>
 <summary><b>Career Break — Global Travel</b> — 12 countries, 5 continents &nbsp;·&nbsp; <code>Jul 2017 – Jun 2018</code></summary>
-<br/>
 
-**A Year Around the World**
+- **A Year Around the World**
 
-Travelled through New Zealand, Chile, the United States, Iceland, Norway, Greece, Bulgaria, the Czech Republic, France, Spain, Morocco, and Italy.
+  Travelled through New Zealand, Chile, the United States, Iceland, Norway, Greece, Bulgaria, the Czech Republic, France, Spain, Morocco, and Italy.
 
-Self-studied Japanese along the way — which led directly to relocating to Japan in 2018.
+  Self-studied Japanese along the way — which led directly to relocating to Japan in 2018.
 
-`Japanese (self-study)`
+  `Japanese (self-study)`
 
 </details>
 
 <details>
 <summary><b>C++ Game Server Engineer</b> — 7K7K, Beijing &nbsp;·&nbsp; <code>Jul 2014 – Jun 2017</code></summary>
-<br/>
 
-**Starlight Legend (MMORPG)** &nbsp;— [gameplay video ↗](https://youtu.be/Q-OZdoF_VGA)
+- **Starlight Legend (MMORPG)** &nbsp;— [gameplay video ↗](https://youtu.be/Q-OZdoF_VGA)
 
-One of three server engineers on this MMORPG, which generated **RMB 20 million in average monthly revenue** across five Asian markets. Designed the cross-server Global Service (shared-memory IPC). Owned most gameplay systems: event engine (hot-reload, refactored from one event per type / day-precision to multiple concurrent events at second-precision), skills, guilds, arena, NPC AI, shop, and leaderboards.
+  One of three server engineers on this MMORPG, which generated **RMB 20 million in average monthly revenue** across five Asian markets. Designed the cross-server Global Service (shared-memory IPC). Owned most gameplay systems: event engine (hot-reload, refactored from one event per type / day-precision to multiple concurrent events at second-precision), skills, guilds, arena, NPC AI, shop, and leaderboards.
 
-`C++` `MySQL` `Bash`
+  `C++` `MySQL` `Bash`
 
 </details>
 
