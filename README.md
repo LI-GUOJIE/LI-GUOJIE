@@ -16,15 +16,13 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 ---
 
-## 📊 At a Glance
+## 📊 Backend Engineering at a Glance
 
-<div align="center">
-
-| 10+ years | 50,000 | 10 million | RMB 20 million |
-|:---------:|:-----:|:-----:|:------:|
-| Backend engineering | HeHe concurrent active users per node in production | HeHe registered players | Starlight Legend average monthly revenue |
-
-</div>
+| Experience | My work and the scale of the project |
+| --- | --- |
+| Backend engineering | **10+ years** building backend systems. |
+| HeHe Restaurant (game) | I designed the Go backend. In production, a single server node handled **50,000 concurrent active users**. The game reached **10 million registered players** overall. |
+| Starlight Legend (online role-playing game) | I was **one of three server engineers**. The game averaged **RMB 20 million in monthly revenue** across five Asian markets. |
 
 <br/>
 
