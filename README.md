@@ -68,7 +68,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
       <br/><br/>
       <b>10,000 Players on One Screen — Prototype</b>
       <br/>
-      <sub>Lockstep frame sync · Redis tree broadcast: root → leaf nodes; clients subscribe to a leaf after token auth &nbsp;|&nbsp; Design + working demo, load-tested &nbsp;|&nbsp; Go (zinx) · Redis</sub>
+      <sub>Load test: 10,000 simulated clients, each sending input every 30 ms · Server tick: 10 ms · Redis tree broadcast: root → leaf nodes; clients subscribe to a leaf after token auth &nbsp;|&nbsp; Go (zinx) · Redis</sub>
       <br/>
     </td>
   </tr>
@@ -169,7 +169,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 - **HeHe Restaurant (Casual Online Game)**
 
-  Designed and implemented the distributed backend in Go. A load-aware gateway assigned players to horizontally scalable game servers. The Global Server prevented duplicate logins, coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
+  Designed and implemented the distributed backend in Go. A load-aware gateway assigned players to horizontally scalable game servers. On repeat login, the Global Server instructed the previous game server to end the active session and allowed the new login only after that session ended. It also coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
 
   In load tests that simulated player actions, one game server handled **50,000 concurrent connections**. In production, **more than 50,000 players were online at once across two game servers**. The game reached **10 million registered players** overall.
 
@@ -182,13 +182,13 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 - **7-Eleven Japan AI Ordering System**
 
-  Core data-processing module for **2+ TB of daily sales data** from 21,000 stores across Japan; later rolled out globally.
+  Built the core module that processed **2+ TB of daily sales data** from 21,000 stores across Japan.
 
   `Python` `pandas` `pytest`
 
 - **Nikkei QUICK Stock Page Migration**
 
-  Self-taught React from scratch and delivered the majority of the codebase in 3 months — the client's original estimate was 1 year.
+  Learned React and wrote most of the code for the Nikkei QUICK stock page migration. The project took three months, compared with the client's estimate of one year.
 
   `React` `Node.js`
 
