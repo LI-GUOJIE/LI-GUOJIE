@@ -180,9 +180,13 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 </details>
 
 <details>
-<summary><b>Career Break — Global Travel</b> — 12 countries, 5 continents &nbsp;·&nbsp; <code>Jul 2017 – Jun 2018</code></summary>
+<summary><b>Freelance Work and Independent Travel</b> &nbsp;·&nbsp; <code>Jul 2017 – Jun 2018</code></summary>
 
-- **A Year Around the World**
+- **Freelance C development**
+
+  Optimized C code for a client through Upwork.
+
+- **A Year Around the World** — 12 countries, 5 continents
 
   Travelled through New Zealand, Chile, the United States, Iceland, Norway, Greece, Bulgaria, the Czech Republic, France, Spain, Morocco, and Italy.
 
