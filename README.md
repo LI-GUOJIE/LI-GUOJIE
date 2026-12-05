@@ -32,7 +32,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
     </tr>
     <tr>
       <td>HeHe Restaurant<br/>(game)</td>
-      <td>I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding more servers. In production, a single game server handled <strong>50,000 concurrent active users</strong>. The game reached <strong>10 million registered players</strong> overall.</td>
+      <td>I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding game servers without downtime. In production, a single game server handled <strong>50,000 concurrent active users</strong>. The game reached <strong>10 million registered players</strong> overall.</td>
     </tr>
     <tr>
       <td>Starlight Legend<br/>(mobile MMORPG)</td>
