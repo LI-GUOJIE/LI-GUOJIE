@@ -18,11 +18,28 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 ## 📊 Backend Engineering at a Glance
 
-| Experience | My work and the scale of the project |
-| --- | --- |
-| Backend engineering | **10+ years** building backend systems. |
-| HeHe Restaurant (game) | I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding more servers. In production, a single game server handled **50,000 concurrent active users**. The game reached **10 million registered players** overall. |
-| Starlight Legend (mobile MMORPG) | I was **one of three server engineers**. The game averaged **RMB 20 million in monthly revenue** across five Asian markets. |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="23%">Experience</th>
+      <th align="left">My work and the scale of the project</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Backend engineering</td>
+      <td><strong>10+ years</strong> building backend systems.</td>
+    </tr>
+    <tr>
+      <td>HeHe Restaurant<br/>(game)</td>
+      <td>I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding more servers. In production, a single game server handled <strong>50,000 concurrent active users</strong>. The game reached <strong>10 million registered players</strong> overall.</td>
+    </tr>
+    <tr>
+      <td>Starlight Legend<br/>(mobile MMORPG)</td>
+      <td>I was <strong>one of three server engineers</strong>. The game averaged <strong>RMB 20 million in monthly revenue</strong> across five Asian markets.</td>
+    </tr>
+  </tbody>
+</table>
 
 <br/>
 
@@ -211,13 +228,9 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 ## 🚀 Open Source
 
-<div align="center">
-
 [![zinx](https://github-stats-extended.vercel.app/api/pin/?username=aceld&repo=zinx&theme=default&border_color=e5e5e5&title_color=0066ff&icon_color=0066ff)](https://github.com/aceld/zinx)
 &nbsp;&nbsp;
 [![AIGC-RPG-DEMO](https://github-stats-extended.vercel.app/api/pin/?username=LI-GUOJIE&repo=AIGC-RPG-DEMO&theme=default&border_color=e5e5e5&title_color=0066ff&icon_color=0066ff)](https://github.com/LI-GUOJIE/AIGC-RPG-DEMO)
-
-</div>
 
 **zinx — Contributor** &nbsp;·&nbsp; [PR #231](https://github.com/aceld/zinx/pull/231) (merged): Added an optional mode to the message dispatcher that assigns a dedicated worker to each connection. &nbsp;`★ 7.8k` &nbsp;`1.3k forks`
 
