@@ -9,7 +9,7 @@
 
 <br/>
 
-I’m a backend engineer with 10+ years of experience. In China, I led server-side engineering on **HeHe Restaurant** and the **CUCKOO** game platform. I designed HeHe’s Go backend and built the services behind CUCKOO’s login and payment SDKs for partner game companies.
+I’m a backend engineer with 10+ years of experience. In China, I led server-side engineering on **HeHe Restaurant** and the **CUCKOO** game platform. I designed HeHe’s distributed backend in Go and built the services behind CUCKOO’s login and payment SDKs for partner game companies.
 At **7K7K**, I was one of three server engineers on *Starlight Legend*. I designed its C++ service for cross-server combat and social features. I also contribute to [zinx](https://github.com/aceld/zinx), a Go networking framework.
 
 <br/>
@@ -21,8 +21,8 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 | Experience | My work and the scale of the project |
 | --- | --- |
 | Backend engineering | **10+ years** building backend systems. |
-| HeHe Restaurant (game) | I designed the Go backend. In production, a single server node handled **50,000 concurrent active users**. The game reached **10 million registered players** overall. |
-| Starlight Legend (online role-playing game) | I was **one of three server engineers**. The game averaged **RMB 20 million in monthly revenue** across five Asian markets. |
+| HeHe Restaurant (game) | I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding more servers. In production, a single game server handled **50,000 concurrent active users**. The game reached **10 million registered players** overall. |
+| Starlight Legend (mobile MMORPG) | I was **one of three server engineers**. The game averaged **RMB 20 million in monthly revenue** across five Asian markets. |
 
 <br/>
 
@@ -152,7 +152,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 - **HeHe Restaurant (Casual Online Game)**
 
-  Designed and implemented the Go server architecture. A load-aware gateway assigned players to horizontally scalable game servers. The Global Server prevented duplicate logins, coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
+  Designed and implemented the distributed backend in Go. A load-aware gateway assigned players to horizontally scalable game servers. The Global Server prevented duplicate logins, coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
 
   Load tests with real gameplay traffic reached **50,000 concurrent active users per node**. The live game later reached the same scale in production, with **10 million registered players** overall.
 
@@ -184,11 +184,11 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
   Optimized C code for a client through Upwork.
 
-- **A Year Around the World** — 12 countries, 5 continents
+- **Independent travel** — 12 countries, 5 continents
 
   Travelled through New Zealand, Chile, the United States, Iceland, Norway, Greece, Bulgaria, the Czech Republic, France, Spain, Morocco, and Italy.
 
-  Self-studied Japanese along the way — which led directly to relocating to Japan in 2018.
+  After the trip, I spent two months studying Japanese before moving to Japan in 2018.
 
   `Japanese (self-study)`
 
@@ -197,7 +197,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 <details>
 <summary><b>C++ Game Server Engineer</b> — 7K7K, Beijing &nbsp;·&nbsp; <code>Jul 2014 – Jun 2017</code></summary>
 
-- **Starlight Legend (MMORPG)** &nbsp;— [gameplay video ↗](https://youtu.be/Q-OZdoF_VGA)
+- **Starlight Legend (mobile MMORPG)** &nbsp;— [gameplay video ↗](https://youtu.be/Q-OZdoF_VGA)
 
   One of three server engineers on this MMORPG, which generated **RMB 20 million in average monthly revenue** across five Asian markets. Designed the cross-server Global Service (shared-memory IPC). Owned most gameplay systems: event engine (hot-reload, refactored from one event per type / day-precision to multiple concurrent events at second-precision), skills, guilds, arena, NPC AI, shop, and leaderboards.
 
