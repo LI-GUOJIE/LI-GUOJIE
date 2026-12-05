@@ -32,7 +32,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
     </tr>
     <tr>
       <td>HeHe Restaurant<br/>(game)</td>
-      <td>I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding game servers without downtime. In production, a single game server handled <strong>50,000 concurrent active users</strong>. The game reached <strong>10 million registered players</strong> overall.</td>
+      <td>I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding game servers without downtime. In load tests, one server handled <strong>50,000 concurrent simulated player connections</strong>. In production, <strong>more than 50,000 players were online at the same time across two servers</strong>. The game reached <strong>10 million registered players</strong> overall.</td>
     </tr>
     <tr>
       <td>Starlight Legend<br/>(mobile MMORPG)</td>
@@ -78,7 +78,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
       <br/><br/>
       <b>Horizontally Scalable Casual Game Server</b>
       <br/>
-      <sub>Load-aware gateway · Horizontally scalable game servers · Redis-backed rankings within Global Server &nbsp;|&nbsp; 50,000 concurrent active users per node in production &nbsp;|&nbsp; Go · Redis</sub>
+      <sub>Load-aware gateway · Horizontally scalable game servers · Redis-backed rankings within Global Server &nbsp;|&nbsp; Over 50,000 concurrent players across two servers in production &nbsp;|&nbsp; Go · Redis</sub>
     </td>
     <td align="center" width="480">
       <img src="./assets/MMORPG.png" width="440" alt="MMORPG Distributed Scene-Server Architecture"/>
@@ -171,7 +171,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
   Designed and implemented the distributed backend in Go. A load-aware gateway assigned players to horizontally scalable game servers. The Global Server prevented duplicate logins, coordinated game nodes and hosted a Redis-backed ranking module. The Platform Server handled SDK integration and GM commands, and the Log Server processed game logs in MySQL. A Redis-based player storage layer reduced login latency.
 
-  Load tests with real gameplay traffic reached **50,000 concurrent active users per node**. The live game later reached the same scale in production, with **10 million registered players** overall.
+  In load tests that simulated player actions, one game server handled **50,000 concurrent connections**. In production, **more than 50,000 players were online at once across two game servers**. The game reached **10 million registered players** overall.
 
   `Go` `Redis` `Bash`
 
