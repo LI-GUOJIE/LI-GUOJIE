@@ -9,7 +9,7 @@
 
 <br/>
 
-I’m a backend engineer with 10+ years of experience. In China, I led server-side engineering on **HeHe Restaurant** and the **CUCKOO** game platform. I designed HeHe’s distributed backend in Go and built the services behind CUCKOO’s login and payment SDKs for partner game companies.
+I’m a backend engineer with 10+ years of experience. In China, I led server-side engineering on an online casual game and a blockchain game platform. I designed from scratch a horizontally scalable Go backend for the casual game, which served 50,000+ concurrent players. At the blockchain game platform, I built the Go login and payment SDK services used by partner game companies.
 At **7K7K**, I was one of three server engineers on *Starlight Legend*. I designed its C++ service for cross-server combat and social features. I am a credited developer of [zinx](https://github.com/aceld/zinx), a Go networking framework. In 2023 I also built a zinx-based metaverse prototype (10,000 players in one scene, simulator-tested) and an AI interactive-fiction prototype that used LLM APIs.
 
 <br/>
@@ -31,8 +31,8 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
       <td><strong>10+ years</strong> building backend systems.</td>
     </tr>
     <tr>
-      <td>HeHe Restaurant<br/>(game)</td>
-      <td>I designed the distributed backend in Go. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding game servers without downtime. In load tests, one server handled <strong>50,000 concurrent simulated player connections</strong>. In production, <strong>more than 50,000 players were online at the same time across two servers</strong>. The game reached <strong>10 million registered players</strong> overall.</td>
+      <td>Online casual game</td>
+      <td>I designed the horizontally scalable backend in Go from scratch. A load-aware gateway assigned players to game servers, so we could scale horizontally by adding game servers without downtime. In load tests, one server handled <strong>50,000 concurrent simulated player connections</strong>. In production, <strong>more than 50,000 players were online at the same time across two servers</strong>. The game reached <strong>10 million registered players</strong> overall.</td>
     </tr>
     <tr>
       <td>Starlight Legend<br/>(mobile MMORPG)</td>
