@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0a1628&height=140&section=header&text=Eric%20(Guojie)%20Li&fontSize=38&fontColor=ffffff&fontAlignY=60&desc=Senior%20Backend%20Engineer%20%E2%80%94%20Go%20%C2%B7%20C%2B%2B%20%C2%B7%20AWS%20%C2%B7%20Blockchain&descAlignY=80&descSize=13&animation=fadeIn">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a1628&height=140&section=header&text=Eric%20(Guojie)%20Li&fontSize=38&fontColor=ffffff&fontAlignY=60&desc=Senior%20Backend%20Engineer%20%E2%80%94%20Go%20%C2%B7%20C%2B%2B%20%C2%B7%20AWS%20%C2%B7%20Blockchain&descAlignY=80&descSize=13&animation=fadeIn" alt="Eric (Guojie) Li — Senior Backend Engineer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0a1628&height=140&section=header&text=Eric%20(Guojie)%20Li&fontSize=38&fontColor=ffffff&fontAlignY=60&desc=Senior%20%2F%20Staff%20Backend%20Engineer%20%E2%80%94%20Go%20%C2%B7%20C%2FC%2B%2B%20%C2%B7%20Python%20%C2%B7%20Real-Time%20Systems%20%C2%B7%20Distributed%20Backends&descAlignY=80&descSize=12&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a1628&height=140&section=header&text=Eric%20(Guojie)%20Li&fontSize=38&fontColor=ffffff&fontAlignY=60&desc=Senior%20%2F%20Staff%20Backend%20Engineer%20%E2%80%94%20Go%20%C2%B7%20C%2FC%2B%2B%20%C2%B7%20Python%20%C2%B7%20Real-Time%20Systems%20%C2%B7%20Distributed%20Backends&descAlignY=80&descSize=12&animation=fadeIn" alt="Eric (Guojie) Li — Senior / Staff Backend Engineer" />
 </picture>
 
 </div>
@@ -10,7 +10,7 @@
 <br/>
 
 I’m a backend engineer with 10+ years of experience. In China, I led server-side engineering on **HeHe Restaurant** and the **CUCKOO** game platform. I designed HeHe’s distributed backend in Go and built the services behind CUCKOO’s login and payment SDKs for partner game companies.
-At **7K7K**, I was one of three server engineers on *Starlight Legend*. I designed its C++ service for cross-server combat and social features. I also contribute to [zinx](https://github.com/aceld/zinx), a Go networking framework.
+At **7K7K**, I was one of three server engineers on *Starlight Legend*. I designed its C++ service for cross-server combat and social features. I am a credited developer of [zinx](https://github.com/aceld/zinx), a Go networking framework. In 2023 I also built a zinx-based metaverse prototype (10,000 players in one scene, simulator-tested) and an AI interactive-fiction prototype that used LLM APIs.
 
 <br/>
 
@@ -122,6 +122,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 
 **Domains**
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-GPT--3.5_·_Claude-6b7280?style=flat-square)
 ![Saviynt](https://img.shields.io/badge/Saviynt_·_Preliminary_Research-0066ff?style=flat-square)
 
 <br/>
@@ -131,7 +132,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 ## 💼 Experience
 
 <details>
-<summary><b>Systems Engineer</b> — Kyoka Co., Ltd., Yokohama &nbsp;·&nbsp; <code>Jul 2024 – present (scheduled to end 31 Dec 2026)</code></summary>
+<summary><b>Systems Engineer</b> — Kyoka, Yokohama &nbsp;·&nbsp; <code>Jul 2024 – present (scheduled to end 31 Dec 2026)</code></summary>
 
 - **Shimizu Corp / Identity Management** &nbsp;`Sep 2025 – present (scheduled to end 31 Dec 2026)`
 
@@ -148,7 +149,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 </details>
 
 <details>
-<summary><b>Lead Game Server Engineer</b> — Hangzhou Qingyu Technology Co., Ltd. &nbsp;·&nbsp; <code>Jul 2023 – Feb 2024</code></summary>
+<summary><b>Lead Game Server Engineer</b> — Hangzhou Qingyu Technology &nbsp;·&nbsp; <code>Jul 2023 – Feb 2024</code></summary>
 
 - **CUCKOO Blockchain Game Platform**
 
@@ -165,7 +166,24 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 </details>
 
 <details>
-<summary><b>Lead Game Server Engineer</b> — Hangzhou Quweiyou Network Technology Co., Ltd. &nbsp;·&nbsp; <code>Sep 2021 – Apr 2023</code></summary>
+<summary><b>Senior Game Server Engineer</b> — Shenlanmengtu, Hangzhou &nbsp;·&nbsp; <code>Apr 2023 – Jun 2023</code></summary>
+
+- **Metaverse prototype (zinx-based)**
+
+  Took over the server side of a zinx-based metaverse prototype and fixed its latency and duplicate-login problems. Target: 10,000 players in a single scene. A simulator test at that scale passed.
+
+  `Go (zinx)`
+
+- **AI interactive-fiction prototype**
+
+  Built the prototype in Python and Gradio, mostly on self-hosted models plus the GPT-3.5 Turbo and Claude APIs, queuing user requests in Redis. It had a story-template editor for designers, a web chat for players, and prompts that summarise long- and short-term memory.
+
+  `Python` `Gradio` `Redis` `LLM APIs`
+
+</details>
+
+<details>
+<summary><b>Lead Game Server Engineer</b> — Hangzhou Quweiyou Network Technology &nbsp;·&nbsp; <code>Sep 2021 – Mar 2023</code></summary>
 
 - **HeHe Restaurant (Casual Online Game)**
 
@@ -232,7 +250,7 @@ At **7K7K**, I was one of three server engineers on *Starlight Legend*. I design
 &nbsp;&nbsp;
 [![AIGC-RPG-DEMO](https://github-stats-extended.vercel.app/api/pin/?username=LI-GUOJIE&repo=AIGC-RPG-DEMO&theme=default&border_color=e5e5e5&title_color=0066ff&icon_color=0066ff)](https://github.com/LI-GUOJIE/AIGC-RPG-DEMO)
 
-**zinx — Contributor** &nbsp;·&nbsp; [PR #231](https://github.com/aceld/zinx/pull/231) (merged): Added an optional mode to the message dispatcher that assigns a dedicated worker to each connection. &nbsp;`★ 7.8k` &nbsp;`1.3k forks`
+**zinx — Credited developer** &nbsp;·&nbsp; [PR #231](https://github.com/aceld/zinx/pull/231) (merged): Added an optional mode to the message dispatcher that assigns a dedicated worker to each connection. &nbsp;`★ 7.8k` &nbsp;`1.3k forks`
 
 **AIGC-RPG-DEMO** &nbsp;·&nbsp; Text-based RPG powered by generative AI, built to run on Google Colab. An experiment in LLM-driven game narrative.
 
